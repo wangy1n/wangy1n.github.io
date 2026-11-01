@@ -15,7 +15,8 @@
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel="icon" type="image/png" href="images/cufe.png">
-    <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+    <script defer src="visitor-counter-config.js"></script>
+    <script defer src="visitor-counter.js"></script>
 </head>
 <body>
 
@@ -49,8 +50,8 @@
             Hi there! I'm <strong>Yin Wang</strong> (王崯 in Chinese).
             I am currently an Assistant Professor at the Artificial Intelligence Research Institute</a>, 
             <a href="https://www.cufe.edu.cn/">Central University of Finance and Economics</a>.
-            My research interests lie in <strong>Generative AI for Digital Humans, Embodied AI and Financial World Models</strong>. I have published several 
-         papers in top-tier venues, including IJCV, TVCG, SCIS, ICCV, ECCV, VR, and has been recognized with 
+            My research interests lie in <strong>Generative AI for Digital Humans, Embodied AI and Financial World Models</strong>. I have published several
+         papers in top-tier venues, including IJCV, TVCG, SCIS, ICCV, ECCV, VR, and has been recognized with
          <strong class="award-text">Best Paper Awards at IEEE VR 2026</strong> and <strong class="award-text">ESI Highly Cited Paper</strong>.
           
 
@@ -656,14 +657,14 @@
     </div>
     
 <!-- Visit Counter -->
-<div class="visit-counter" aria-label="Site visit statistics">
-    <span id="busuanzi_container_site_pv">
+<div id="site-visit-counter" class="visit-counter" aria-label="Site visit statistics" style="display: none;">
+    <span>
         <i class="fas fa-eye"></i>
-        Total Views: <strong id="busuanzi_value_site_pv">--</strong>
+        Total Views: <strong id="site-total-views"></strong>
     </span>
-    <span id="busuanzi_container_site_uv">
+    <span>
         <i class="fas fa-user"></i>
-        Visitors: <strong id="busuanzi_value_site_uv">--</strong>
+        Visitors: <strong id="site-total-visitors"></strong>
     </span>
 </div>
 
