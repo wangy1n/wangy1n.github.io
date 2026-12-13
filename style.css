@@ -678,6 +678,42 @@ ol {
     font-size: 13px;
 }
 
+.grants-list {
+    display: grid;
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.grant-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 14px 18px;
+    border: 1px solid var(--light-border);
+    border-left: 4px solid var(--accent);
+    border-radius: 8px;
+    background: var(--white);
+    color: var(--dark-brown);
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+.grant-item > span:first-child {
+    min-width: 0;
+}
+
+.grant-date {
+    flex-shrink: 0;
+    color: var(--accent);
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
 /* ============================================
    Academic Service
    ============================================ */
